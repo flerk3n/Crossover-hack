@@ -39,6 +39,8 @@ configuration.
 
 Restart CrossOver after the script completes.
 
+After the script finishes, restart CrossOver for the changes to take effect.
+
 ## Requirements
 
 - macOS
